@@ -19,7 +19,7 @@ El repositorio mantiene una arquitectura limpia y modular separando la lógica d
 ├── funciones.py           # Capa de lógica: generación de gráficos (Matplotlib/Plotly) y cálculos
 ├── requirements.txt       # Declaración de dependencias y librerías del proyecto
 └── ventas_data.xlsx       # Base de datos histórica (Ventas, CAC, Fechas)
-
+```
 🛠️ Requisitos Previos e Instalación
 Sigue estos pasos para configurar tu entorno local de desarrollo. Se requiere Python 3.9 o superior instalado en el sistema.
 
@@ -43,6 +43,6 @@ streamlit run app.py
 Una vez ejecutado, la aplicación se abrirá de forma automática en tu navegador web predeterminado en la dirección local: http://localhost:8501.
 
 📊 Módulos Disponibles en el Panel Lateral
-Prospección: Visualización detallada que contrasta el histórico 2023-2025 frente a la proyección automatizada del 2026.
-Ventas Vs ROI: Reporte analítico con tablas de impacto gerencial para evaluar la eficiencia de la inversión en marketing.
-Churn Ventas: Gráficos dinámicos e interactivos de la pérdida de clientes y rendimiento comercial.
+* Prospección: Visualización detallada que contrasta el histórico 2023-2025 frente a la proyección automatizada del 2026.
+* Ventas Vs ROI: Reporte analítico con tablas de impacto gerencial para evaluar la eficiencia de la inversión en marketing.
+* Churn Ventas: Gráficos dinámicos e interactivos de la pérdida de clientes y rendimiento comercial.
